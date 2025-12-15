@@ -45,6 +45,9 @@ function switchTab(e){
     displayMenu();
   }
   else if(e.target.innerHTML=='Contact'){
+    displayContact()
+    let content=document.querySelector(".menuItemContainer");
+    content.innerHTML="";
     displayContact();
   }
 }
